@@ -1,4 +1,4 @@
-# Welcome to the DeskHop Wiki!
+# Welcome to the DeskHop Troubleshooting Wiki!
 
 ## Troubleshooting
 
