@@ -2,10 +2,21 @@
 
 ## Quick diagnostics (release v0.4+)
 
-Connect both Picos to their outputs, then plug in just the keyboard to board A. LEDs should flash quickly back and forth.
-Repeat with USB port on board B. If both LEDs flash in both cases, all is good! If not, keep reading.
+Connect both Picos to their outputs, then plug in just the keyboard to board A. LEDs should flash quickly back and forth (once).
 
-## Wiring and assembly
+![board_ok2](https://github.com/hrvach/deskhop/assets/7192749/63e36046-7d8c-476b-87b1-58c81ce4e7ec)
+
+This means board A talks to your USB device correctly and can send messages to the other board. 
+Repeat with USB port on board B. 
+
+**If both LEDs flash in both cases, all is good!** 
+
+If only one LED blinks, the board talks to your USB device correctly but cannot send messages to the other board. 
+Check #1 or #2 in _Wiring and Assembly_ section depending on the board.
+
+If no LEDs flash after plugging in, this means board A can't talk to your USB device. Check #4 in _Wiring and Assembly_ section.
+
+## Wiring and Assembly
 
 ### 1. Pressing caps-lock toggles leds correctly but mouse only works on output B
 
