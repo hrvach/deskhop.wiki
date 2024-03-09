@@ -58,3 +58,6 @@ None of the solutions are particularly nice. :-|
 
 Try this [test_fw.zip](https://github.com/hrvach/deskhop/files/13894137/test_fw.zip), as it seems your device's descriptor might haven't been parsed/interpreted correctly. It would be helpful if you could [share the descriptor using usbhid-dump](https://github.com/DIGImend/usbhid-dump) if on Linux, or find an alternative on your OS.
 
+### 4. Try this first
+
+Right Shift + F12 + D resets saved settings which might end in resolving your problem if it's due to the wrong config being saved in flash.
