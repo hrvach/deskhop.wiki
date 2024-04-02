@@ -44,15 +44,21 @@ Repeat for board B.
 
 ## Firmware
 
-### 1. If I build from source, it doesn't work
+### 1. My keyboard doesn't work
 
-Go to pico-sdk/lib/tinyusb and check what is the last commit you're on (git log), then do a 'git pull' and try rebuilding.
+Try setting ENFORCE_PORTS to 1 in user_config.h and rebuilding.
 
 ### 2. I have multiple displays on a windows machine and cursor stays on one screen
 
-It seems Microsoft KB5003637 update to Win 10 [brok^H^H^H^H changed the HID system behavior](https://answers.microsoft.com/en-us/windows/forum/all/kb5003637-ms-usb-hid-driver-absolute-positioning/90be17fd-45f3-4de4-8e5b-cc1c465324b5). I have no idea if it's going to be reverted at some point, the fix might be to either build a hid driver to report raw hid with MOUSE_VIRTUAL_DESKTOP flag or create a workaround to either have another "relative mode" mouse endpoint that sends a 1px delta when you reach the end of the screen or emulate that with a keyboard + accessibility mode numpad.
+It seems Microsoft KB5003637 update to Win 10 [brok^H^H^H^H changed the HID system behavior](https://answers.microsoft.com/en-us/windows/forum/all/kb5003637-ms-usb-hid-driver-absolute-positioning/90be17fd-45f3-4de4-8e5b-cc1c465324b5). 
 
-None of the solutions are particularly nice. :-|
+There are workarounds in latest firmware release. You need to park your mouse on the affected screen and press
+
+RIGHT SHIFT + BACKSPACE + 2 first (to inform the box you have two screens on that output)
+
+and then RIGHT SHIFT + BACKSPACE + 7, 8 or 9 depending if your OS on that output is Linux, Windows or MacOS.
+
+Mac workaround is better, Windows one is still rather crappy.
 
 ### 3. My mouse just moves horizontally or it does crazy dance around the screen
 
