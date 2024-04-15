@@ -1,5 +1,5 @@
 # Debugging DeskHop
-(kindly provided by Jan Almeroth)
+(kindly provided by [Jan Almeroth](https://github.com/jalmeroth/deskhop/wiki/Debugging))
 
 ## Build for debugging
 
@@ -35,6 +35,8 @@ set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -DDH_DEBUG=1")
 ## Serial Wire Debug (SWD)
 
 DeskHop can be debugged and flashed via SWD, you can use a third Raspberry Pi Pico and the [picoprobe](https://github.com/raspberrypi/debugprobe) firmware therefore. For more information check out the [Getting started with Raspberry Pi Pico](ihttps://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf) guide.
+
+![321784062-4b70be3e-9a17-4cc1-8711-835dd0e9efe4](https://github.com/hrvach/deskhop/assets/7192749/f5f35087-b5d2-44c2-af92-7dd18209fbf0)
 
 
 ## OpenOCD
